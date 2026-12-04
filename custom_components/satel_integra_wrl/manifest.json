@@ -1,0 +1,14 @@
+{
+  "domain": "satel_integra_wrl",
+  "name": "Satel Integra (WRL)",
+  "codeowners": [
+    "@bartoszpierzchlewicz"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/bartoszpierzchlewicz/ha-satel-integra-wrl_128",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/bartoszpierzchlewicz/ha-satel-integra-wrl_128/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

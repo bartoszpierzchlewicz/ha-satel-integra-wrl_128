@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Satel Integra",
+        "description": "Enter the address of the ETHM module's integration protocol port.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "code": "User code"
+        },
+        "data_description": {
+          "host": "IP address of the ETHM-1 module.",
+          "port": "Integration protocol port, 7094 by default.",
+          "code": "Optional. Only needed for arming, disarming and switching outputs."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the panel. Check the address, and make sure nothing else is holding the integration port open."
+    },
+    "abort": {
+      "already_configured": "This panel is already configured."
+    }
+  },
+  "services": {
+    "rescan_names": {
+      "name": "Rescan object names",
+      "description": "Forget the cached zone, output and partition names and read them from the panel again. Use this after renaming something in the panel."
+    }
+  },
+  "issues": {
+    "installation_file_invalid": {
+      "title": "Satel settings file is invalid",
+      "description": "The file {filename} could not be used, so shutters, buttons and arm modes are off until it is fixed: {error}"
+    }
+  }
+}

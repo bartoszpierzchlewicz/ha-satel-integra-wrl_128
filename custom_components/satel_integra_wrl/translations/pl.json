@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Satel Integra",
+        "description": "Podaj adres portu protokołu integracji modułu ETHM.",
+        "data": {
+          "host": "Adres",
+          "port": "Port",
+          "code": "Kod użytkownika"
+        },
+        "data_description": {
+          "host": "Adres IP modułu ETHM-1.",
+          "port": "Port protokołu integracji, domyślnie 7094.",
+          "code": "Opcjonalny. Potrzebny tylko do uzbrajania, rozbrajania i sterowania wyjściami."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z centralą. Sprawdź adres i upewnij się, że nic innego nie trzyma otwartego portu integracji."
+    },
+    "abort": {
+      "already_configured": "Ta centrala jest już skonfigurowana."
+    }
+  },
+  "services": {
+    "rescan_names": {
+      "name": "Przeskanuj nazwy ponownie",
+      "description": "Usuwa zapamiętane nazwy wejść, wyjść i stref i czyta je z centrali od nowa. Użyj po zmianie nazwy w centrali."
+    }
+  },
+  "issues": {
+    "installation_file_invalid": {
+      "title": "Plik ustawień Satela jest nieprawidłowy",
+      "description": "Nie można użyć pliku {filename}, więc rolety, przyciski i tryby uzbrajania są wyłączone, dopóki go nie poprawisz: {error}"
+    }
+  }
+}
